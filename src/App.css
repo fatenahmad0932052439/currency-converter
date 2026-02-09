@@ -1,0 +1,28 @@
+
+*{
+  margin:0px;
+  padding:0px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #282c34; /* خلفية غامقة */
+  padding: 1vw;
+
+   margin:0px;
+
+
+}
+
+body{
+  background-color: antiquewhite;
+}
+
+
+h2{
+  color: #070707;
+}
+
+
